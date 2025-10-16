@@ -319,7 +319,7 @@ MODEL=deepseek-chat
 API_KEY="sk-xxxxxxxxxx"
 ```
 
-💡 **提示**：可以使用 OpenAI 官方 API，也可以使用兼容的第三方服务（如 Azure OpenAI、本地部署的模型等）。
+💡 **提示**：可以使用 OpenAI 官方 API，也可以使用兼容的第三方服务（如 Deepseek、本地部署的模型等）。
 
 ### 3.2 客户端代码架构
 
@@ -679,7 +679,7 @@ You: 读取 hello.txt 的内容
 Assistant: 文件 hello.txt 的内容是：Hello MCP!
 ```
 
-**[截图占位 5：客户端运行效果]**  
+![Client 端运行效果](./images/client_rufn.png)
 _说明：显示完整的交互过程，包含 3 个示例对话（列出文件、创建文件、读取文件）_
 
 ---
@@ -818,7 +818,7 @@ MCP 正在快速成长为 AI 应用开发的标准协议。无论你是要构建
 
 ---
 
-**本文代码仓库**：完整代码可在 GitHub 查看（如果你发布到 GitHub，这里填写链接）
+**本文代码仓库**：完整代码可在 GitHub 查看（https://github.com/zhangzs/MCP_Client_Server）
 
-**字数统计**：约 4200 字
+
 
